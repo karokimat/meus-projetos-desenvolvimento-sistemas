@@ -1,0 +1,57 @@
+1. Visualização de Arquivos e Pastas
+
+Liste todos os arquivos da pasta com o comando:
+
+Mostre apenas os arquivos com extensão .txt.
+
+Exiba os arquivos organizados em forma de árvore:
+
+2. Criação e Navegação de Diretórios
+
+Crie uma pasta chamada TESTE_DOS.
+
+
+Acesse a pasta criada.
+
+
+Volte para a pasta anterior.
+
+3. Manipulação de Arquivos
+
+Crie um novo arquivo de texto chamado anotacoes.txt usando o comando copy com anotacoes.txt
+
+(digite uma frase qualquer e pressione CTRL + Z para salvar).
+
+Exiba o conteúdo do arquivo criado:
+
+
+Copie o arquivo Exemplo1.txt (presente na pasta) para dentro da pasta TESTE_DOS.
+
+Copie o arquivo programa1.py e renomeie para programa_backup.py.
+
+4. Exclusão de Arquivos e Pastas
+
+Delete o arquivo Exemplo2.txt.
+
+Apague a pasta TESTE_DOS (dica: primeiro apague os arquivos dentro dela).
+
+5. Comandos de Tela e Informações
+
+Limpe a tela do prompt de comando.
+
+
+Mostre os atributos do arquivo Trabalho de Pesquisa 1.docx.
+
+Torne o arquivo Trabalho de Pesquisa 1.docx somente leitura.
+
+Remova o atributo de somente leitura.
+
+Desafio Final
+
+Crie uma pasta chamada PROJETO.
+
+Copie todos os arquivos com extensão .png e .jpg para dentro dessa pasta.
+
+Crie dentro de PROJETO um arquivo de anotações usando copy con chamado readme.txt.
+
+Liste o conteúdo da pasta PROJETO em formato de árvore.

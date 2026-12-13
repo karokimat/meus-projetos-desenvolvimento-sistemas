@@ -1,0 +1,35 @@
+@echo off
+cls
+echo Listando o conteúdo da pasta
+pause 
+dir /w /p
+
+
+md aula10
+
+cd aula10
+
+copy con alunos.txt
+Khetany
+Luis
+Maria Alexia
+Maria Eduarda
+Mateus
+Miguel
+Mikael
+Milena
+Murilo
+Nicolas
+Pedro
+Pietro
+Ramon
+Samuel
+Sara
+Sidney
+Tainara
+Vitor C
+Vitor G
+Wenderson^Z
+
+copy alunos.txt alunos.bkp
+

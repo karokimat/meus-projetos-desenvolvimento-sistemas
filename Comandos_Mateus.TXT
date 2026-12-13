@@ -1,0 +1,27 @@
+1. R + Windows --> cmd --> dir (listando os arquivos e pastas)
+dir *.txt
+tree /F | findstr ".txt"
+
+2.md TESTE_DOS. --> cd TESTE_DOS. --> cd..
+
+3.copy com anotações.txt
+RECEBA^Z
+type anotações.txt
+copy Exemplo1.txt TESTO_DOS.
+copy programa1.py programa backup.py
+
+4.del Exemplo.txt
+del TESTE_DOS\*.*
+rmdir TESTE_DOS
+
+5.cls
+attrib "Trabalho de Pesquisa 1.docx"
+attrib +R "Trabalho de Pesquisa 1.docx"
+attrib -R "Trabalho de Pesquisa 1.docx"
+
+Desafio Final
+mkdir PROJETO
+copy *.png PROJETO
+copy *.jpg PROJETO
+copy com PROJETO\readme.txt
+tree PROJETO /F
