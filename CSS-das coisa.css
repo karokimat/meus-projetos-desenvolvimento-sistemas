@@ -1,0 +1,41 @@
+body{background-image:url(Imagem\ fundo.jpeg); /* imagem de fundo */
+	  background-attachment:fixed;
+      background-repeat:no-repeat;
+	  background-size:100%}
+footer { /* rodapé */
+   position:fixed;
+   left:0;
+   bottom:0;
+   width:100%;
+   background-color:black;
+   color:green;
+   text-align:center;}
+   li {float: left; /* os links ficam na esquerda */
+}
+li a {
+    display:block;  /* menu de bloco, vai utilizar a linha toda */
+    padding:10px;
+}
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: auto; /* aparece visivel o que está dentro do bloco */ 
+  background-color:gray;}
+
+  a:link {  /* cores dos links */
+    color: purple;
+	
+}
+
+a:visited {
+    color: red;
+}
+
+a:hover {
+    color: yellow;
+}
+
+a:active {
+    color: green;
+}

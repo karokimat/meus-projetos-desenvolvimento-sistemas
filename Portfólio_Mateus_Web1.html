@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mateus Portfólio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Rye&display=swap" rel="stylesheet">
+    <style>
+    * {
+        box-sizing: border-box; 
+        /* 	border-box = navegador calcule a largura/altura do elemento contando não apenas o seu conteúdo, mas também considerando o padding (espaçamento) e border (borda) do elemento. */
+    }
+    
+    body {font-family: Rye;
+        padding: 10px;
+        background: #000000;
+    }
+    
+    
+    header { /* parte superior */
+        padding: 12px;
+        text-align: center;
+        background: rgb(200, 200, 200);
+    
+        }
+    
+    header h1 {
+        font-size: 53px;
+    }
+    
+    
+    .menu {
+       overflow:hidden;
+        background-color: rgb(210, 180, 140);
+    }
+    /* overflow: hidden - As opções de overflow (ultrapassou) incluem ocultar o conteúdo excedente, ativar barras de rolagem para visualizar o conteúdo excedente ou exibir o conteúdo para um outro arquivo . */
+    
+    .menu a {
+        float: left; 
+        display: block; 
+        color: rgb(100, 50, 255);
+        padding: 14px 29px; /* altura e largura */
+        text-decoration: none; 
+    }
+    
+    
+    .menu a:hover { 
+        background-color: #ddd;
+        color: black;
+    }
+    
+    
+    .leftcolumn {   
+        float: left;
+        width: 75%;
+        }
+    
+    
+    .rightcolumn {
+        float: left;
+        width: 25%;
+        background-color: #000;
+        padding-left: 20px;
+    }
+    
+    
+    .class1 {
+        background-image:url(Imagens/Sapo.gif);
+        background-repeat:no-repeat;
+        background-size: 100% 100%;
+        width:100%;
+        height:50%;
+        padding: 20px;
+    }
+    .class2{
+        background-image:url(imagens/Eu.jpg);
+        background-repeat:no-repeat;
+        background-size: 100% 100%;
+        width:100%;
+        height:50%;
+        padding:20px;
+    }
+    
+    .class3{
+        background-image:url(imagens/Gatojump.gif);
+        background-repeat:no-repeat;
+        background-size: 100% 100%;
+        width:100%;
+        height:50%;
+        padding:20px;
+    }
+    
+    .card {
+        background-color: white;
+        padding: 20px;
+        margin-top: 20px;
+        height:40%
+    }
+    
+    
+    
+    footer { 
+        text-align: center;
+        background: #ddd;
+        margin-bottom:0px;
+        width:100%;
+        position:fixed;
+        bottom:0;
+        
+    }
+    
+    /* tablet */
+    @media screen and (max-width: 800px) {
+        .leftcolumn, .rightcolumn {   
+            width: 100%;
+            padding: 0;
+        }
+    }
+    
+    /* celular */
+    @media screen and (max-width: 400px) {
+        .menu a {
+            float: none;
+            width: 100%;
+        }
+    }
+    </style>
+    </head>
+    
+    <body>
+    <header>
+      <h1>Portfólio --- Mateus</h1>
+      <p>*Todos os meus trabalhos*</p>
+    </header>
+    
+    <div class="menu">
+      <a href="HTML- Loja.html">Lojinha</a>
+      <a href="TAREFA CLAUDINEY.HTML">Convite</a>
+      <a href="Página web de esporte.HTML">Video, Audio e lista</a>
+      <a href="Web 1.Html">Praias</a>
+      <a href="Loja_Mateus.Html">Formulário da Lojinha</a>
+      <a href="Tabela Brasileirão Série A.Html">Tabela Brasileirão</a>
+      <a href="Naves-Mateus.Html">Página de Naves</a>
+      <a href="Index-animais peçonhentos.HTML">Animais peçonhentos</a>
+      <a href="Display-Inline.html">Jogos recomendados</a>
+      <a href="Mateus-Augusto-PW.HTML">Frases motivacionais de Santos</a>
+      <a href="Mateus-Augusto-PW2.HTML">Continuação das frases motivacionais</a>
+    </div>
+    
+    <div class="row">
+      <div class="leftcolumn">
+        <div class="card">
+          <h2>Sobre meus trabalhos</h2>
+          <h5>Os links abaixo do meu portfólio são todos os trabalhos que realizei ao decorrer do meu curso de DS no modulo de programação web 1, eles estão
+            organizados, de modo que a lojinha foi meu primeiro contato com o html e a continuação está acontecendo nesse portifólio no qual estou mostrando 
+            os trabalhos que realizei, 08/10.</h5>
+          <div class="class1" style="height:500px;">Receba</div>
+          <p>Sinceramente tudo é levado muito a sério, as vezes é necessário descontrair para ficar bem.</p>
+          <p>É claro que você É OBRIGADO A GOSTAR DESSE GIF ELE É INCRIVEL E ENGRAÇADO 😂</p>
+        </div>
+        <div class="card">
+          <h2>Meus hobbies e gostos</h2>
+          <h5>Um dos meus hobbies são jogos rpg e de estrátegia como Pokemon, Clash royale, Xadrez etc, além de eu gostar muito de animais.
+          Esse gif aqui em baixo mostra o porque eu acho incrivel os animais, 08/10</h5>
+          <div class="class3" style="height:800px; background-size:100%;"></div>
+        </div>
+      </div>
+      <div class="rightcolumn">
+        <div class="card">
+          <h2>Sobre mim</h2>
+          <div class="class2" style="height:200px;"></div>
+          <p>Sou Mateus Augusto de Oliveira e Silva, nascido em 12/06/2007, sou Católico Apóstolico Romano desde a minha infância, eu amo viajar, no momento estou cursando Desenvolvimento de Sistemas na Etec e tenho aprendido muito na área da tecnológia, consequêntemente pretendo seguir nessa área em meus futuros trabalhos.</p>
+        </div>
+        <div class="card">
+          <h3>Imagens e gifs usados</h3>
+          <div class="class2" style="height:200px;"></div>
+          <div class="class1" style="height:200px;"></div>
+          <div class="class3" style="height:200px;"></div>
+        </div>
+        <div class="card">
+          <h3>Objetivo no módulo de Web 1</h3>
+          <p>Meu objetivo é aprender o básico sobre o html e o css para poder produzir páginas coerentes com o que eu quero fazer.</p>
+        </div>
+      </div>
+    </div>
+    <p>
+    <footer>
+      <h2>© Todos os trabalhos feitos em 2025</h2>
+    </footer>
+    
+</body>
+</html>

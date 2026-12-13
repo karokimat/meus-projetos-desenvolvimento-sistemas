@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro da lojinha</title>
+</head>
+<body bgcolor="black">
+    <div align="center">
+    <font color="Red" size="10" face="Papyrus">Lojinha dos Jogos</font>
+    <br>
+    </div>
+    <h3> <font color="White"> Preencha as colunas abaixo </font> </h3>
+    </br>
+<form action="" method="post">
+<fieldset>
+<legend><font color="white">Dados de Usuário</font></legend>
+<!-- Cor no texto e placeholder = texto explicativo do campo -->
+<font color="blue">
+Nome de Usuário:
+</font>
+ <input type="text" name="nome" size="40" placeholder="digite seu nome de usuário"> <p>
+ <!-- label ajuda no preenchimento, um clique leva ao campo -->
+<label>
+<font color="white">E-mail:</font> <input type="text" name="endereco" size="50" placeholder="digite seu e-mail">
+</label> 
+<p>
+<label>
+<font color="white">Senha:</font> <input type="password" name="senha" maxlength="3" size="12" placeholder="digite sua senha">
+</label>
+<p>
+<font color="white">Perguntas importântes:</font> <input type="hidden" name="dados" size="120">
+<p>
+    <font color="white">Desses produtos quais você tem interesse?</font>
+<br>
+<input type="radio" name="Detetive" value="Jogo de tabuleiro do Detetive">
+<font color="white">Jogo de tabuleiro do Detetive</font>
+ <br>
+<input type="radio" name="Baralho" value="Baralho de truco">
+<font color="white">Baralho de truco</font>
+<br>
+<input type="radio" name="Memória" value="Jogo da memória">
+<font color="white">Jogo da memória</font>
+<br>
+<input type="radio" name="Xadrez" value="Xadrez gigante">
+<font color="white">Baralho de truco</font>
+<br>
+<input type="radio" name="Uno" value="Baralho de Uno">
+<font color="white">Baralho de Uno</font>
+ <br><br>
+ <font color="white">Desses tipos de jogos qual você tem interesse?</font>
+<br>
+<input type="checkbox" name="ter" value="P"> <font color="white">Estratégia</font>
+<br>
+<input type="checkbox" name="ter" value="D"> <font color="white">Lógica</font>
+<br>
+<input type="checkbox" name="ter" value="A"> <font color="white">Competitivos</font>
+<br>
+<input type="checkbox" name="ter" value="X"> <font color="white">Casuais</font>
+<br>
+<imput type="checkbox" name="ter" value="B"> <font color="white">Cartas</font>
+</input>
+ <p>
+		
+    <font color="white">Qual seu jogo favorito da loja?</font>
+<br>
+<select name="jogo" >
+<option value="Detetive"> <font color="white">Jogo de tabuleiro do Detetive </font></option>
+<option value="Baralho"><font color="white"> Baralho de truco </font></option>
+<option value="Memória" selected> <font color="white">Jogo da memória</font> </option>
+<option value="Xadrez"> <font color="white">Xadrez gigante</font></option>
+<option value="Uno"><font color="white"> Baralho de Uno</font> </option>
+</select><p>
+
+    <font color="white">O que você acha que pode melhorar na Lojinha compartilhe conosco:</font><br>
+<textarea name="obs" cols="60" rows="10"> </textarea>
+<br>
+<input type="submit" value="Enviar"></imput>
+<input type="reset" value="Resetar"></imput>
+<div align="center">
+<font color="Green" Size="10" face="Arial">Obrigado!</font>
+<br>
+<img src="Gif_gatinhofofo.gif" width="500" heigth="400">
+</div>
+</body>
+</html>
