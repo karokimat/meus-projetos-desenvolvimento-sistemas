@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Distância</title>
+</head>
+<body>
+    
+    <h1>Cálculos de viagem</h1>
+
+    <label for="ltp">Tempo gasto em horas:</label>
+    <input type="number" id="vtp" placeholder="Ex: 12">
+    <label for="lvlc">Velocidade em kilometros:</label>
+    <input type="number" id="vvlc" placeholder="Ex: 60">
+    <button onclick="distancia()">Cálculos de viagem</button>
+  
+    <div id="Medivel"></div>
+    <div id="Teste"></div>
+    <div id="resultado"></div>
+  
+    <script>
+      function distancia() {
+              var vtp = parseFloat(document.getElementById("vtp").value);
+              var vvlc = parseFloat(document.getElementById("vvlc").value);
+
+              if (isNaN(vtp) || isNaN(vvlc)) {
+                  document.getElementById("resultado").innerText = "Por favor, insira números válidos.";
+                  return;
+              }
+  
+            const distancia = vtp*vvlc
+            const litros = distancia/12
+            const mediavl = distancia/vtp
+
+                  document.getElementById("resultado").textContent = "A distância é em km: " + distancia.toFixed(2); // Exibe a média formatada
+                  document.getElementById("Teste").textContent = "litros usados por quilometros: " + litros.toFixed(2);
+                  document.getElementById("Medivel").textContent = "A velocidade média de km/h é: " + mediavl.toFixed(2);
+              }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width , initial-scale=1.0">
+    <title>Prestação de um bem atrasado</title>
+</head>
+<body>
+        <h1>Dados de valor, tempo e taxa</h1>
+
+    <label for="val">Valor:</label>
+    <input type="number" id="val" placeholder="Ex: 77">
+
+    <label for="tem">Tempo:</label>
+    <input type="number" id="tem" placeholder="Ex: 07">
+
+    <label for="tax">Taxa:</label>
+    <input type="number" id="tax" placeholder="Ex: 12">
+
+    <button onclick="calprestac()">Calculo</button>
+  
+    <div id="resultado"></div>
+  
+    <script>
+      function calprestac() {
+              var val = parseFloat(document.getElementById("val").value);
+              var tem = parseFloat(document.getElementById("tem").value);
+              var tax = parseFloat(document.getElementById("tax").value);
+
+              if (isNaN(val) ||isNaN (tem) ||isNaN (tax)) {
+                  document.getElementById("resultado").innerText = "Por favor, insira números válidos.";
+                  return;
+              }
+  
+              const juros = val*tax/100*tem;
+              const prestacao = val + juros;
+  
+                  document.getElementById("resultado").textContent = "A prestação é R$: " + prestacao.toFixed(2); // Exibe a média formatada
+              }
+    </script>
+
+</body>
+</html>

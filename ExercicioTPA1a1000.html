@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>1 a 1000 de par em par</title>
+</head>
+<body>
+
+  <h1>Contagem</h1>
+
+  <button onclick="Contagem()">Contar 1 até 1000 de par em par</button>
+
+  <div id="resultado"></div>
+
+  <script>
+    function Contagem() {
+      const resultado = document.getElementById("resultado");
+
+      resultado.innerHTML = ""; // limpa resultados anteriores
+
+      let Texto = `<h3>Contagem 0 a 1000 de par em par</h3>`;
+
+      for (let i = 0; i <= 1000; i+=2) // Pode-se mudar no final os simbolos de += por ==, -=. Mas tem que se atentar ao i com <= que pode ser >=, >, <. 
+       {
+        Texto += i+ "<br>";
+      }
+
+      resultado.innerHTML = Texto;
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversão</title>
+</head>
+<body>
+
+    <h1>Conversão de Fahrenheit para Célsius</h1>
+
+    <label for="lfah">Valor de Fahrenheit:</label>
+    <input type="number" id="vfah" placeholder="Ex: 34">
+    <button onclick="converterfpc()">Célsius</button>
+  
+    <div id="resultado"></div>
+  
+    <script>
+      function converterfpc() {
+              var vfah = parseFloat(document.getElementById("vfah").value);
+             
+              if (isNaN(vfah)) {
+                  document.getElementById("resultado").innerText = "Por favor, insira números válidos.";
+                  return;
+              }
+  
+              const Converter = (vfah-32)*5 /9
+  
+                  document.getElementById("resultado").textContent = "A conversão é: " + Converter.toFixed(2); // Exibe a média formatada
+              }
+    </script>
+
+</body>
+</html>

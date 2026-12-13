@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Calculadora de Média</title>
+</head>
+<body>
+
+  <h1>Calculadora de Média Aritmética</h1>
+  <label for="numeros">Digite os números separados por vírgula (ex: 10,1;20,30):</label>
+  <input type="text" id="numeros">
+  <button onclick="calcularMedia()">Calcular Média</button>
+  <p id="resultado"></p>
+
+  <script>
+    function calcularMedia() {
+      const inputNumeros = document.getElementById('numeros').value;
+      const resultadoElement = document.getElementById('resultado');
+
+      if (!inputNumeros) {
+        resultadoElement.textContent = "Por favor, insira os números.";
+        return;
+      }
+
+      // Divide a string em um array de strings e remove espaços em branco extras
+      const numerosString = inputNumeros.split(/[\s;]+/); // Aceita vírgula, ponto e vírgula ou espaço como separador
+
+      let soma = 0;
+      let contador = 0;
+
+      for (let i = 0; i < numerosString.length; i++) {
+        const numero = parseFloat(numerosString[i]); // Converte para número
+
+        // Verifica se a conversão foi bem-sucedida e se não é um número inválido
+        if (!isNaN(numero)) {
+          soma += numero;
+          contador++;
+        } else {
+          resultadoElement.textContent = `Erro: "${numerosString[i]}" não é um número válido.`;
+          return;
+        }
+      }
+
+      if (contador > 0) {
+        const media = soma / contador;
+        resultadoElement.textContent = `A média é: ${media}`;
+      } else {
+        resultadoElement.textContent = "Nenhum número válido foi inserido para calcular a média.";
+      }
+    }
+  </script>
+
+</body>
+</html>

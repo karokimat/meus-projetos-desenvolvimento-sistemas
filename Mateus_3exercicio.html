@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lata de óleo</title>
+</head>
+<body>
+
+    <h1>Volume de uma lata de óleo</h1>
+
+    <label for="lra">Valor do raio da circuferência:</label>
+    <input type="number" id="vra" placeholder="Ex: 34">
+    <label for="ltam">Altura da lata:</label>
+    <input type="number" id="vtam" placeholder="Ex: 10">
+    <button onclick="volume()">Volume da lata de óleo</button>
+  
+    <div id="Teste"></div>
+    <div id="Teste1"></div>
+    <div id="resultado"></div>
+  
+    <script>
+      function volume() {
+              var vra = parseFloat(document.getElementById("vra").value);
+              var vtam = parseFloat(document.getElementById("vtam").value);
+
+              if (isNaN(vtam) || isNaN(vra)) {
+                  document.getElementById("resultado").innerText = "Por favor, insira números válidos.";
+                  return;
+              }
+  
+              const volume = 3.14159*(vra*vra)*vtam
+  
+                  document.getElementById("resultado").textContent = "O volume é: " + volume.toFixed(2); // Exibe a média formatada
+                  document.getElementById("Teste").textContent = "raio: " + vra.toFixed(2);
+                  document.getElementById("Teste1").textContent = "altura: " + vtam.toFixed(2);
+              }
+    </script>
+
+</body>
+</html>
